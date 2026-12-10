@@ -1,6 +1,6 @@
-const CACHE = 'orbe-financas-v30';
+const CACHE = 'orbe-financas-v33';
 const PREFIX = 'orbe-financas-';
-const ASSETS = ['./index.html', './manifest.json', './icons/icon-192.png', './icons/icon-512.png'];
+const ASSETS = ['./index.html', './manifest.json', './icons/icon-180.png?v=33', './icons/icon-192.png?v=33', './icons/icon-512.png?v=33'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
